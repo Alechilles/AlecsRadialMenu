@@ -5,7 +5,7 @@
     "prerelease": false
   },
   "packaging": "jar",
-  "artifactNameTemplate": "Alec's Radial Menu v{version}.jar",
+  "artifactNameTemplate": "Alecs-Radial-Menu-v{version}.jar",
   "versionSource": "pom",
   "versionFile": "pom.xml",
   "requiresTameworkDependency": false,
