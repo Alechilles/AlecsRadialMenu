@@ -74,6 +74,8 @@ AutoCloseable npcRegistration = api.registerNpcActionHandler("Example.InspectNpc
 
 The target is live only during the callback. Do not retain `RadialMenuNpcTarget`, its reference, NPC component, or store after the callback returns.
 
+`target.npc()` is the engine's `NPCEntity` component. On Hytale 0.8 that class is an empty compatibility shell with no role or NPC state, so a handler that must also run on 0.8 reads NPC state through `target.reference()` and `target.store()` instead.
+
 ## Remove registrations
 
 Both registration methods return an `AutoCloseable`. Close it when your mod shuts down or no longer owns the action ID:

@@ -11,10 +11,10 @@ Parent: [Reference Library](/mod/alecs-radial-menu/reference-library) · [Home](
 
 ## Declared compatibility
 
-Alec's Radial Menu version `2.0.3` declares:
+The current version of Alec's Radial Menu declares:
 
 ```text
->=0.5.0 <0.7.0
+>=0.7.0 <0.9.0 || >=0.8.0-pre.1 <0.8.0
 ```
 
 The plugin also requires the Hytale asset and NPC modules.
