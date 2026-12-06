@@ -10,7 +10,6 @@ import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
 import com.hypixel.hytale.server.npc.asset.builder.BuilderSupport;
 import com.hypixel.hytale.server.npc.corecomponents.SensorBase;
 import com.hypixel.hytale.server.npc.instructions.ExecutionSupport;
-import com.hypixel.hytale.server.npc.role.Role;
 import com.hypixel.hytale.server.npc.role.support.StateSupport;
 import com.hypixel.hytale.server.npc.sensorinfo.InfoProvider;
 
@@ -23,16 +22,6 @@ public final class SensorRadialMenuResult extends SensorBase {
         super(builder);
         this.menuId = builder.getMenuId(support);
         this.resultId = builder.getResultId(support);
-    }
-
-    public boolean matches(@Nonnull Ref<EntityStore> npcRef,
-                           @Nonnull Role role,
-                           double dt,
-                           @Nonnull Store<EntityStore> store) {
-        if (once && triggered) {
-            return false;
-        }
-        return matchesResult(npcRef, NpcSupportAccess.state(role, npcRef, store), store);
     }
 
     @Override
