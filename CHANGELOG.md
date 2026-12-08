@@ -1,12 +1,9 @@
 # Changelog
 
-## Unreleased
+## 2.1.0 - Update 8 Support - 2026-12-08
 
 - Added Hytale Update 8 support: one jar now runs on Hytale `0.7.x` and `0.8.x`. Support for Update 5 and Update 6 (`0.5.x` and `0.6.x`) is dropped.
 - Fixed the translation keys for the example item and the example NPC name, which the server could not find.
-
-## 2.0.5 - Update Checker Compatibility Hotfix - 2026-10-13
-
 - Added the CurseForge project ID to the plugin manifest so update checkers can identify the project without a manual mapping.
 - Configured the same project ID for Gradle manifest generation.
 
